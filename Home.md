@@ -1,9 +1,9 @@
 # Welcome to the robogame wiki!
-(under construction)
+Summary: (under construction)
 
 ## Table of Contents:
 
-1. Storyline
+1. [Storyline](https://github.com/AndrewGnagy/robogame/wiki/Storyline)
 
 2. [Game Mechanics And Features](https://github.com/AndrewGnagy/robogame/wiki/Game-Mechanics-And-Features)
 
