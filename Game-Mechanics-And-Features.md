@@ -1,5 +1,3 @@
-Brainstorming Robot Stuff:
-
 Craft Types:
 * Terrestrial - bonus on land and super weak on water
 * Air - no bonus
