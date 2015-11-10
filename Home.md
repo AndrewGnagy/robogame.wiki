@@ -7,5 +7,7 @@ Summary: (under construction)
 
 2. [Game Mechanics And Features](https://github.com/AndrewGnagy/robogame/wiki/Game-Mechanics-And-Features)
 
-3. Structure
+3. [Structure](https://github.com/AndrewGnagy/robogame/wiki/Structure)
+
+4. Glossary
 
