@@ -1,9 +1,9 @@
-Craft Types:
+## Craft Types:
 * Terrestrial - bonus on land and super weak on water
 * Air - no bonus
 * Naval - super bonus on water and weak everything else
 
-Energy Types:
+## Energy Types:
 * Steam Punk - water (strong vs combustion, weak vs solar)
 * Combustion Engine - fire (strong vs solar, weak vs steam)
 * Solar - electric (strong vs steam, weak vs combustion)
@@ -11,7 +11,17 @@ Energy Types:
 * version 2.0 - Nuke Tech
 * version 2.0 - Solar Tech
 
-Weapons\Skills:
+## Robot Stats:
+* Attack
+* Defense
+* Speed
+* Agility
+* Special Attack
+* Special Defense
+* Energy/Stamina
+* Health Points
+
+## Weapons\Skills:
 * Anti-Air
 * Long-Range Artillery
 * Stealth
@@ -51,13 +61,3 @@ Weapons\Skills:
 * Bombers
 * Cannons
 * Self-Destruct
-
-Robot Stats:
-* Attack
-* Defense
-* Speed
-* Agility
-* Special Attack
-* Special Defense
-* Energy/Stamina
-* Health Points
